@@ -262,6 +262,7 @@ The services in this category allow you to track personal and fitness goals util
 * [QLever](https://qlever.dev/osm-planet/) - SPARQL API for OSM data. ([Wiki](https://wiki.openstreetmap.org/wiki/QLever))
 * [Sophox](https://sophox.org/) - SPARQL API for OSM data. ([Wiki](https://wiki.openstreetmap.org/wiki/Sophox))
 * [MapAtlas](https://mapatlas.eu) - REST API for geocoding, routing, isochrone, matrix, map matching, and MVT vector tiles built on OpenStreetMap data. ([Docs](https://docs.mapatlas.xyz/))
+* [Nominatim OSM Geocoding MCP](https://nominatim-osm-geocoding-mcp.lipmichal.workers.dev/mcp) - Open-source MCP server wrapping OpenStreetMap Nominatim for forward geocoding, reverse geocoding, OSM object lookups, and bounding box queries with zero API keys. ([Source Code](https://github.com/theluckystrike/nominatim-osm-geocoding-mcp))
 
 ## Miscellaneous
 

@@ -177,6 +177,7 @@ This section is a great place to start if you want to get into improving OpenStr
 * [Streets GL](https://github.com/StrandedKitty/streets-gl) - OpenStreetMap 3D renderer powered by WebGL2. ([Wiki](https://wiki.openstreetmap.org/wiki/Streets_GL))
 * [openclimbing.org](https://openclimbing.org) - A map for rock climbers with editor for creating interactive climbing guides based on OpenStreetMap.
 * [SafeStreets](https://safestreets.streetsandcommons.com) - Free address-level walkability and pedestrian-safety analysis, scoring any neighborhood on a 15-minute-city framework using OpenStreetMap data.
+* [Via Nostalgia](https://vianostalgia.com/) - Free heritage map and walking app: 2.7 million heritage places in 164 countries, walking routes, long trails, rivers and lakes, built on OSM and Wikidata.
 
 ### Mobile Maps
 

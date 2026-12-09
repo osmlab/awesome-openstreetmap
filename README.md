@@ -108,6 +108,7 @@ We also have a list of <a href="UNMAINTAINED.md">unmaintained projects</a>. If y
 ### Native Tools
 
 * [Baremaps](https://www.baremaps.com/) - Open source pipeline for producing Mapbox vector tiles from OpenStreetMap with Postgis and Java. ([Source Code](https://github.com/baremaps/baremaps))
+* [Atlas](https://github.com/zeSchlausKwab/atlas) - Self-hosted Rust/WASM map stack compiling OpenStreetMap PBF extracts into single immutable `.atlas` v4 archives with offset-free family Merkle trees, offline MLD routing, search, 3D WebGL2 rendering, and static HTTPS or peer-to-peer FIPS delivery.
 
 ### Browser Extensions
 

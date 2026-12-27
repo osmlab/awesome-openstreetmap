@@ -177,6 +177,7 @@ This section is a great place to start if you want to get into improving OpenStr
 * [Streets GL](https://github.com/StrandedKitty/streets-gl) - OpenStreetMap 3D renderer powered by WebGL2. ([Wiki](https://wiki.openstreetmap.org/wiki/Streets_GL))
 * [openclimbing.org](https://openclimbing.org) - A map for rock climbers with editor for creating interactive climbing guides based on OpenStreetMap.
 * [SafeStreets](https://safestreets.streetsandcommons.com) - Free address-level walkability and pedestrian-safety analysis, scoring any neighborhood on a 15-minute-city framework using OpenStreetMap data.
+* [Almaty in 3D](https://almaty.talentless.studio/) - 3D map of Almaty, Kazakhstan, with address search in Kazakh, Russian and English. It shows for every building whether its height is mapped or estimated. ([Source Code](https://github.com/Talentless-Studio/almaty-3d))
 
 ### Mobile Maps
 

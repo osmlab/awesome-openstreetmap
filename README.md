@@ -203,6 +203,7 @@ This section is a great place to start if you want to get into improving OpenStr
 * [Arnis](https://github.com/louis-e/arnis) - Generate cities from real life in Minecraft using Python.
 * [PanoGuessr](https://panoguessr.com/) - A geography game that uses Panoramax to challenge players in identifying locations worldwide from Panoramax images. ([Source Code](https://gitlab.com/panoguessr/panoguessr.com))
 * [PanoramaxGuessr](https://panoramaxguessr.k327.eu/) - A geography game that serves as a FOSS alternative to GeoGuessr, using Panoramax imagery for location identification. ([Source Code](https://codeberg.org/k327/panoramaxguessr))
+* [Walk and Guess](https://walkandguess.com/) - Free, zero-login 3D city-guessing browser game built with OpenStreetMap street and building layouts across hundreds of historic world cities in 180+ countries.
 
 ### Goal Tracking
 
